@@ -1,0 +1,22 @@
+{
+    "name": "gbitstudio/opencart-test-utils",
+    "description": "Утилиты и базовые классы для тестирования модулей OpenCart",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Gregory Biter",
+            "email": "gregorybiter@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "phpunit/phpunit": "^9.5",
+        "mockery/mockery": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gbitstudio\\OpenCartTestUtils\\": "src/OpenCartTestUtils/"
+        }
+    }
+}
